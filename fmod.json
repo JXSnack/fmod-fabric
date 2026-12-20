@@ -21,6 +21,6 @@
     },
 
     "gradle": {
-        "dependencyImpl": "modImplementation \"%s\""
+        "dependencyImpl": "modImplementation %s"
     }
 }
