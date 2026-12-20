@@ -12,7 +12,7 @@ loom {
 }
 
 repositories {
-    maven { url = "https://maven.parchmentmc.org" }
+    //maven { url = "https://maven.parchmentmc.org" } no parchment available yet
 
     %flatmod:maven%
 }
@@ -23,7 +23,7 @@ dependencies {
 
     mappings loom.layered() {
         officialMojangMappings()
-        parchment("org.parchmentmc.data:parchment-${project.minecraft_version}:${project.parchment_version}@zip")
+        //parchment("org.parchmentmc.data:parchment-${project.minecraft_version}:${project.parchment_version}@zip") no parchment available yet
     }
 
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
