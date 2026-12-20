@@ -4,7 +4,7 @@
     },
 
     "facetPlatform": "FABRIC",
-    "minecraft": "1.21.1",
+    "minecraft": "26.4.1",
 
     "retain": [".gradle", "run"],
     "extract": {
