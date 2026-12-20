@@ -4,7 +4,7 @@
     },
 
     "facetPlatform": "FABRIC",
-    "minecraft": "26.4.1",
+    "minecraft": "1.21.1",
 
     "retain": [".gradle", "run"],
     "extract": {
@@ -16,11 +16,11 @@
     "init": {
         "maven": [],
         "require": [
-            "maven@net.fabricmc.fabric-api:fabric-api 0.170.0+26.4.1"
+            "maven@net.fabricmc.fabric-api:fabric-api 0.116.19+1.21.1"
         ]
     },
 
     "gradle": {
-        "dependencyImpl": "implementation \"%s\""
+        "dependencyImpl": "modImplementation %s"
     }
 }
