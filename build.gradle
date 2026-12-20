@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
     id 'maven-publish'
 }
 
@@ -12,19 +12,12 @@ loom {
 }
 
 repositories {
-    //maven { url = "https://maven.parchmentmc.org" } no parchment available yet
-
     %flatmod:maven%
 }
 
 dependencies {
     // To change the versions see the gradle.properties file
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-
-    /*mappings loom.layered() {
-        officialMojangMappings()
-        parchment("org.parchmentmc.data:parchment-${project.minecraft_version}:${project.parchment_version}@zip") no parchment available yet
-    }*/
 
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
