@@ -18,5 +18,9 @@
         "require": [
             "maven@net.fabricmc.fabric-api:fabric-api 0.116.19+1.21.1"
         ]
+    },
+
+    "gradle": {
+        "dependencyImpl": "modImplementation \"%s\""
     }
 }
